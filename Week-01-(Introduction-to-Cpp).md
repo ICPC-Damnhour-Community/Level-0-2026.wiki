@@ -16,5 +16,19 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 ## 🎥 Lecture Session
 |📝 Topic| 🔗 Link|
 |------|-----|
+|Recording| |
+|Additional resources mentioned|- [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)|
 
+***
+## 📄 Mentoring Session
+|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
+|-------|-------|------|
 
+***
+## 📄 Practice Sheet
+📌 How to solve your first problem in Vjudge? and how to ask for help in discord?: [Watch Here](https://www.youtube.com/watch?v=KwUqxKf-y3U)
+* Sheet Link: [Access Problem Sheet](https://vjudge.net/contest/670119)
+* Problems:
+
+|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
+|----------|--------|--------|
