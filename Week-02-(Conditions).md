@@ -6,4 +6,4 @@ Welcome to Week 2! 🎉 This week, we’ll learn the conditions in C++, a fundam
 ## 📚 Key Resources
 |📝 Topic|🔗 Link|
 |------|------|
-|Conditions|[Watch Here (Condition Part to 01:20:46)](https://youtu.be/u-twOxjsLGU)
+|Conditions|[Watch Here (Condition Part to 01:20:46)](https://youtu.be/u-twOxjsLGU&t=4846s)
