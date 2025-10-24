@@ -21,6 +21,15 @@ C++ STL advanced containers and comparator topics 👇
 | More on Sets, Maps | 📖 Article | [Read Here](https://usaco.guide/silver/intro-sorted-sets?lang=cpp) |
 | Priority Queues | 📖 Article | [Read Here](https://usaco.guide/silver/priority-queues) |
 ***
+## 🎥 Additional Learning - Prof. Mostafa Saad
+|📝 Topic|🔗 Link|
+|--|--|
+|Heap|[▶ Watch Here](https://www.youtube.com/watch?v=8GqjRhlmccg)|
+|Binary Search Tree|[▶ Watch Here](https://www.youtube.com/watch?v=ujkHdLMwirM)|
+|Hash Table|[▶ Watch Here](https://www.youtube.com/watch?v=Rp3KxUdV09Y)|
+
+***
+
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
