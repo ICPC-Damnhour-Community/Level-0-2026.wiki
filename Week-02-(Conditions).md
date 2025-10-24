@@ -19,6 +19,12 @@ Welcome to Week 2! 🎉 This week, we’ll learn the conditions in C++, a fundam
 |💻 Codes and Solutions||
 
 ***
+## 📄 Mentoring Session
+|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
+|----|-----|-----|
+
+***
+
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
