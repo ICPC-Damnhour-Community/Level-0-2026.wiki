@@ -22,7 +22,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 
 |Week | Topic |
 |-----|--------|
-|[Week 0](./Week-00-(Getting Started))| Introduction to programming, online judges, and setting up your environment.|
+|[Week 0](./Week-00-(Getting-Started))| Introduction to programming, online judges, and setting up your environment.|
 |[Week 1]()| Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and output, Errors, Comments.|
 |[Week 2](url) | Conditions: If-Else, Switch|
 |[Week 3](url) | Loops: For, While, Do-while.|
