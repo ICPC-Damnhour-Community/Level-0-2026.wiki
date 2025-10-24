@@ -27,8 +27,7 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 ***
 ## 📄 Practice Sheet
 📌 How to solve your first problem in Vjudge? and how to ask for help in discord?: [Watch Here](https://www.youtube.com/watch?v=KwUqxKf-y3U)
-* Sheet Link: [Access Problem Sheet](https://vjudge.net/contest/670119)
-* Problems:
+
 
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |----------|--------|--------|
