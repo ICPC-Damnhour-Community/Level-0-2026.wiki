@@ -29,7 +29,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |[Week 4](./Week-04-(Functions)) | Functions: Creating and using functions, Built-in Functions.|
 |[Week 5](./Week-05-(Arrays)) | Arrays: 1D, 2D, and 3D arrays.|
 |[Week 6](./Week-06-(Strings)) | Char Arrays, and Strings Functions.|
-|[Week 7](./Week-07-(Phase-2-Qualification)) | Revision for Phase 2 Qualification Contest|
+|[Week 7](./Week-07-(Pointers-and-Dynamic-memory-allocation)) | Pointers and Dynamic memory allocation|
 |[Week 8](./Week-08-(Time-Complexity-&-Recursion)) | Complexity Analysis, and Recursion.|
 |[Week 9](./Week-09-(Introduction-to-OOP-&-Pointers)) | Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).|
 |[Week 10](./Week-10-(Arrays,-Vectors-&-Pairs)) | Arrays and STL1: Vector, Pair with implementation.|
