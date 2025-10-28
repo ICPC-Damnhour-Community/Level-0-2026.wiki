@@ -31,10 +31,10 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |[Week 6](./Week-06-(Strings)) | Char Arrays, and Strings Functions.|
 |[Week 7](./Week-07-(Pointers-and-Dynamic-memory-allocation)) | Pointers and Dynamic memory allocation|
 |[Week 8](./Week-08-(Time-Complexity-&-Recursion)) | Complexity Analysis, and Recursion.|
-|[Week 9](./Week-09-(Introduction-to-OOP-&-Pointers)) | Pointers, Memory allocation, and Introduction to Object-oriented programming (OOP).|
-|[Week 10](./Week-10-(Arrays,-Vectors-&-Pairs)) | Arrays and STL1: Vector, Pair with implementation.|
-|[Week 11](./Week-11-(Stack,-Queue-&-Deque)) | STL2: Queue, Stack and Deque.|
-|[Week 12](./Week-12-(Set,-Map,-and-Priority-Queue)) | STL3: Priority_queue, Set and Map.|
+|[Week 9](./Week-09-(Revision-and-Level1-Qualification-Contest)) | Revision and Level1 Qualification Contest|
+
+***
+
 ## 📖 How to Use This Wiki
 1. Watch this video to learn how to use the wiki effectively [Watch Here](https://www.youtube.com/watch?v=ru0RHXSl_go).
 Each week has its own page with videos, problem sheets, and resources—go through them in sequence.
