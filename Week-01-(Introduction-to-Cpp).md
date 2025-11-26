@@ -16,7 +16,8 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 ## 🎥 Lecture Session
 |📝 Topic| 🔗 Link|
 |------|-----|
-|Recording| |[session](https://youtu.be/JKFLkmL4ZDw?si=_VJHSWh73YO4AiDj)
+|Recording| |[session](https://youtu.be/JKFLkmL4ZDw?si=_VJHSWh73YO4AiDj)|
+
 |Slides|[slides](https://www.canva.com/design/DAG04GFpZHI/nfc0Hhk4cbz22ut9ew7ncQ/edit?utm_content=DAG04GFpZHI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 |Additional resources mentioned|- [Overflow and Type Casting](https://youtu.be/DsHN4NWNNvY)<br>- [Modular Arithmetic](https://youtu.be/VWK0BOUmdBs)|
 
