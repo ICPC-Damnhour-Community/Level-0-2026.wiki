@@ -22,8 +22,15 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|-------|-------|------|
+|🔍 Problem Name|💻 Code Solution|
+|-------|------|
+| ** ** Session_1 | https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Session_1.pdf |
+| **A -** Again Twenty Five | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Again%20Twenty%20Five!.cpp) |
+| **B -** Contest | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Contest.cpp) |
+| **C -** Digit | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Digit.cpp) |
+| **D -** Largest Number | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Largest%20Number.cpp) |
+| **E -** Simple Sum | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Simple%20Sum.cpp) |
+
 
 ***
 ## 📄 Practice Sheet
