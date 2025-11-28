@@ -22,8 +22,8 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 
 ***
 ## 📄 Mentoring Session
-| Session_1 | [Slides]https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Session_1.pdf |
 |🔍 Problem Name|💻 Code Solution|
+| Session_1 | [Slides](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Session_1.pdf) |
 |-------|------|
 | **A -** Again Twenty Five | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Again%20Twenty%20Five!.cpp) |
 | **B -** Contest | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Contest.cpp) |
