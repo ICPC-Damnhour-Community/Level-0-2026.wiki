@@ -39,22 +39,16 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |----------|--------|--------|
-| Problem A|[Video](https://www.youtube.com/watch?v=Ko2c38KWQ3k&t=0s) |[Code](https://drive.google.com/file/d/1xZx51JkmUp6NiLHXaGMTwravYMa8gI4X/view?usp=drive_link) |
-|Problem B|[Video](https://www.youtube.com/watch?v=Ko2c38KWQ3k&t=221s)|[Code](https://drive.google.com/file/d/1226-bOm7nzRyP0ESMvQecHcNXZmzjlQf/view?usp=drive_link)|
-|Problem C|[Video](https://www.youtube.com/watch?v=Ko2c38KWQ3k&t=546s)|[Code](https://drive.google.com/file/d/1kdx-d0FRyIS1ykgXsNgdzTQKgn0pPRzr/view?usp=drive_link)|   
-|Problem D|[Video](https://www.youtube.com/watch?v=Ko2c38KWQ3k&t=1005s)|[Code](https://drive.google.com/file/d/1UsmOrChXmHxxf1nCe_BxkDOVGA3fwuDw/view?usp=drive_link)|
-|Problem E|[Video](https://www.youtube.com/watch?v=44k81RIP4Ho&t=0s)|[Code](https://drive.google.com/file/d/1ogA2YAFxfUh-i-rN0iNMLUeoKYvqwZrY/view?usp=drive_link)|
-|Problem F|[Video](https://www.youtube.com/watch?v=44k81RIP4Ho&t=352s)|[Code](https://drive.google.com/file/d/1U0NbyrQJXVBHoOeuMa2BIGj6HWr8rHPK/view?usp=drive_link)|
-|Problem G|[Video](https://www.youtube.com/watch?v=44k81RIP4Ho&t=569s)|[Code](https://drive.google.com/file/d/1cX1DTjOg4zDBWv9lyrefen7Lshuhvf7h/view?usp=drive_link)|
-|Problem H|[Video](https://www.youtube.com/watch?v=44k81RIP4Ho&t=780s)|[Code](https://drive.google.com/file/d/11EM6iTSxp8QJU8uo3hrkhsYnaDE8OcGe/view?usp=drive_link)|  
-|Problem I|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=43s)|[Code](https://drive.google.com/drive/folders/1imtffssbl0ejPAjmKvtvM9B2wjt5De1R?usp=drive_link)|
-|Problem J|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=163s)|[Code](https://drive.google.com/drive/folders/1GNmeFXBkQHS65iUorVDFo8W4kUPuCXae?usp=drive_link)|
-|Problem K|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=392s)|[Code](https://drive.google.com/drive/folders/19W4PMcWkWiqkUffGe5pn5KQ7XIyN3zep?usp=drive_link)|
-|Problem L|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=505s)|[Code](https://drive.google.com/drive/folders/15yk8GsXbO4XIIwClOhrGmok2g-KBW42i?usp=drive_link)|
-|Problem M|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=635s)|[Code](https://drive.google.com/drive/folders/18IKOxcma22o-SvIrBgO7MY0TDA7SU6j4?usp=drive_link)|
-|Problem N|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=806s)|[Code](https://drive.google.com/drive/folders/1AoaSFQSEFHj9CK2xHsuQpbFENP9xjIaF?usp=drive_link)|
-|Problem O|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=959s)|[Code](https://drive.google.com/drive/folders/1BQijJ5425F_E97rPJxB5bHhL63il-7rY?usp=drive_link)|
-|Problem P|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=1129s)|[Code](https://drive.google.com/drive/folders/19Asdc4r_-I__tlM0kcft-2eSq-VP8S4o?usp=drive_link)|
+|Problem A|[Video](https://www.youtube.com/watch?v=44k81RIP4Ho&t=0s)|[Code](https://drive.google.com/file/d/1ogA2YAFxfUh-i-rN0iNMLUeoKYvqwZrY/view?usp=drive_link)|
+|Problem B|[Video](https://www.youtube.com/watch?v=44k81RIP4Ho&t=352s)|[Code](https://drive.google.com/file/d/1U0NbyrQJXVBHoOeuMa2BIGj6HWr8rHPK/view?usp=drive_link)|
+|Problem C|[Video](https://www.youtube.com/watch?v=44k81RIP4Ho&t=780s)|[Code](https://drive.google.com/file/d/11EM6iTSxp8QJU8uo3hrkhsYnaDE8OcGe/view?usp=drive_link)|    
+|Problem D|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=43s)|[Code](https://drive.google.com/drive/folders/1imtffssbl0ejPAjmKvtvM9B2wjt5De1R?usp=drive_link)|
+|Problem E|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=163s)|[Code](https://drive.google.com/drive/folders/1GNmeFXBkQHS65iUorVDFo8W4kUPuCXae?usp=drive_link)|
+|Problem F|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=392s)|[Code](https://drive.google.com/drive/folders/19W4PMcWkWiqkUffGe5pn5KQ7XIyN3zep?usp=drive_link)|
+|Problem G|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=505s)|[Code](https://drive.google.com/drive/folders/15yk8GsXbO4XIIwClOhrGmok2g-KBW42i?usp=drive_link)|
+|Problem H|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=635s)|[Code](https://drive.google.com/drive/folders/18IKOxcma22o-SvIrBgO7MY0TDA7SU6j4?usp=drive_link)|
+|Problem I|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=959s)|[Code](https://drive.google.com/drive/folders/1BQijJ5425F_E97rPJxB5bHhL63il-7rY?usp=drive_link)|
+|Problem J|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=1129s)|[Code](https://drive.google.com/drive/folders/19Asdc4r_-I__tlM0kcft-2eSq-VP8S4o?usp=drive_link)|
 
 
 
