@@ -20,9 +20,15 @@ Welcome to Week 2! 🎉 This week, we’ll learn the conditions in C++, a fundam
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
-
+|🔍 Problem Name|💻 Code Solution|
+|-------|------|
+| Session_2 | [Notes](https://www.notion.so/Session-2-Conditions-2c0076696fef81e5a22cdbaab5d7c4db?source=copy_link) |
+| **A -** Election 2 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Election%202.cpp) |
+| **B -** First Digit | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/First%20Digit.cpp) |
+| **C -** Hard Compare | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Hard%20Compare.cpp) |
+| **D -** Lucky Numbers | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Lucky%20Numbers.cpp) |
+| **E -** Range Product | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Range%20Product.cpp) |
+| **E -** Restoring Three Numbers | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Restoring%20Three%20Numbers.cpp) |
 ***
 
 ## 📄 Practice Sheet
