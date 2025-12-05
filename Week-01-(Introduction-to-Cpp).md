@@ -49,6 +49,10 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 |Problem H|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=635s)|[Code](https://drive.google.com/drive/folders/18IKOxcma22o-SvIrBgO7MY0TDA7SU6j4?usp=drive_link)|
 |Problem I|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=959s)|[Code](https://drive.google.com/drive/folders/1BQijJ5425F_E97rPJxB5bHhL63il-7rY?usp=drive_link)|
 |Problem J|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=1129s)|[Code](https://drive.google.com/drive/folders/19Asdc4r_-I__tlM0kcft-2eSq-VP8S4o?usp=drive_link)|
+|Problem K|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=505s)|[Code](https://drive.google.com/drive/folders/1PS_V9r1n_sHEHl6WIWZDdrmocqmvcdHb)|
+|Problem L|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=635s)|[Code](https://drive.google.com/drive/folders/18IKOxcma22o-SvIrBgO7MY0TDA7SU6j4?usp=drive_link)|
+|Problem M|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=959s)|[Code](https://drive.google.com/drive/folders/1BQijJ5425F_E97rPJxB5bHhL63il-7rY?usp=drive_link)|
+|Problem N|[Video](https://www.youtube.com/watch?v=5J3l93o5SH8&t=1129s)|[Code](https://drive.google.com/drive/folders/19Asdc4r_-I__tlM0kcft-2eSq-VP8S4o?usp=drive_link)|
 
 
 
