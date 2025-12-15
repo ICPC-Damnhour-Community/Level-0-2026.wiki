@@ -27,6 +27,7 @@ Welcome to Week 3! 🎉 This week, we’ll dive into loops in C++, a core progra
 ***
 ## 📄 Mentoring Session
 |🔍 Problem Name|💻 Code Solution|
+|------|-----|
 | **A -** [Soldier and Bananas](https://codeforces.com/contest/546/problem/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Mentoring/Soldier%20and%20Bananas.cpp) |
 | **B -** [Multiplication Table](https://codeforces.com/contest/577/problem/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Mentoring/Multiplication%20Table.cpp) |
 | **C -** [Primes from 1 to n](https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/J) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Mentoring/Primes%20from%201%20to%20n.cpp) |
