@@ -25,7 +25,7 @@ Welcome to Week 4! 🎉 This week, we’ll explore arrays in C++, a fundamental 
 |📝 Topic|🔗 Link|
 |------|-----|
 |🎬 Recording||
-|📄 Slides| |
+|📄 Slides| [slides](https://www.canva.com/design/DAG7TZUJNCg/kyMyzlyYKnEMHCiwUf_9uA/edit?utm_content=DAG7TZUJNCg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 |🔍 problems||
 |💻 Codes and Solutions||
 
