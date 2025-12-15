@@ -24,7 +24,7 @@ Be sure to utilize the resources, lectures, and practice problems provided to en
 ## 📄 Mentoring Session
 |🔍 Problem Name|💻 Code Solution|
 |-------|------|
-| Session_1 | [Slides](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Session_1.pdf) |
+| Session_1 | [slides](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Session_1.pdf) |
 | **A -** [Again Twenty Five](https://codeforces.com/contest/630/problem/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Again%20Twenty%20Five!.cpp) |
 | **B -** [Contest](https://codeforces.com/group/iEA3POa8Ps/contest/270648/problem/F) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Contest.cpp) |
 | **C -** [Digit](https://codeforces.com/group/iEA3POa8Ps/contest/270648/problem/C) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-1/Mentoring/Digit.cpp) |
