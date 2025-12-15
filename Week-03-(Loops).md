@@ -19,7 +19,7 @@ Welcome to Week 3! 🎉 This week, we’ll dive into loops in C++, a core progra
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
+|🎬 Recording|[Session](https://youtu.be/HVigad1MfBk?feature=shared)
 |📄 Slides|[slides](https://www.canva.com/design/DAG6wBqqx_g/uwBlz1FqpZbegEp3qlTq8Q/view?utm_content=DAG6wBqqx_g&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hfed4a23b72) |
 |🔍 problems||
 |💻 Codes and Solutions||
