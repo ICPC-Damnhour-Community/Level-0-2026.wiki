@@ -23,12 +23,12 @@ Welcome to Week 2! 🎉 This week, we’ll learn the conditions in C++, a fundam
 |🔍 Problem Name|💻 Code Solution|
 |-------|------|
 | Session_2 | [Notes](https://www.notion.so/Session-2-Conditions-2c0076696fef81e5a22cdbaab5d7c4db?source=copy_link) |
-| **A -** Election 2 | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Election%202.cpp) |
-| **B -** First Digit | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/First%20Digit.cpp) |
-| **C -** Hard Compare | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Hard%20Compare.cpp) |
-| **D -** Lucky Numbers | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Lucky%20Numbers.cpp) |
-| **E -** Range Product | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Range%20Product.cpp) |
-| **E -** Restoring Three Numbers | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Restoring%20Three%20Numbers.cpp) |
+| **A -** [Election 2](https://atcoder.jp/contests/abc366/tasks/abc366_a) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Election%202.cpp) |
+| **B -** [First Digit](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/P) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/First%20Digit.cpp) |
+| **C -** [Hard Compare](https://codeforces.com/group/MWSDmqGsZm/contest/219158/problem/Z) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Hard%20Compare.cpp) |
+| **D -** [Lucky Numbers](https://codeforces.com/group/MWSDmqGsZm/contest/326175/problem/I) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Lucky%20Numbers.cpp) |
+| **E -** [Range Product](https://atcoder.jp/contests/agc002/tasks/agc002_a?lang=en) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Range%20Product.cpp) |
+| **F -** [Restoring Three Numbers](https://codeforces.com/problemset/problem/1154/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-2/Mentoring/Restoring%20Three%20Numbers.cpp) |
 ***
 
 ## 📄 Practice Sheet
