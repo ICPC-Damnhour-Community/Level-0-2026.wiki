@@ -1,5 +1,7 @@
-# ## ### [text](url)# ICPC Damanhour Community - Level 0 Problem Solving Training 🚀
-Welcome to the Level 0 - 2025 Training! This platform will guide you through your journey to becoming proficient in competitive programming.
+# ICPC Damanhour Community - Level 0 Problem Solving Training 🚀
+
+Welcome to the **Level 0 - 2026 Training**! This platform will guide you through your journey to becoming proficient in competitive programming.
+
 
 ## 🌟 Important Platforms
 * **Vjudge Groups:**
