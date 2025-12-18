@@ -26,8 +26,8 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |[Week 1](./Week-01-(Introduction-to-Cpp))| Introduction to C++: Basic structure (Syntax, Comments), Data types and variables, Operators, Input and output, Errors, Comments.|
 |[Week 2](./Week-02-(Conditions))| Conditions: If-Else, Switch|
 |[Week 3](./Week-03-(Loops)) | Loops: For, While, Do-while.|
-|[Week 4](./Week-04-(Functions)) | Functions: Creating and using functions, Built-in Functions.|
-|[Week 5](./Week-05-(Arrays)) | Arrays: 1D, 2D, and 3D arrays.|
+|[Week 4](./Week-04-(Arrays)) | Arrays: 1D, 2D, and 3D arrays.|
+|[Week 5](./Week-05-(Functions)) |Functions: Creating and using functions, Built-in Functions.
 |[Week 6](./Week-06-(Strings)) | Char Arrays, and Strings Functions.|
 |[Week 7](./Week-07-(Pointers-and-Dynamic-memory-allocation)) | Pointers and Dynamic memory allocation|
 |[Week 8](./Week-08-(Time-Complexity-&-Recursion)) | Complexity Analysis, and Recursion.|
