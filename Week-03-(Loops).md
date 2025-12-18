@@ -65,3 +65,12 @@ Welcome to Week 3! 🎉 This week, we’ll dive into loops in C++, a core progra
 | **Problem X** | [Video (00:14:53)](https://www.youtube.com/watch?v=H8rR_RBQ9FI&t=893s) |[Code](https://drive.google.com/file/d/1INp9uTr5PeDgOnCLfRPwDbiTE1aRUXkl/view?usp=drive_link)
 | **Problem Y** | [Video (00:41:07)](https://www.youtube.com/watch?v=H8rR_RBQ9FI&t=2467s) |[Code](https://drive.google.com/file/d/1l7O8xtfNNU-QQo4SEAUTbJHc8ZCmf52M/view?usp=drive_link)
 | **Problem Z** | [Video (00:54:21)](https://www.youtube.com/watch?v=H8rR_RBQ9FI&t=3261s) |[Code](https://drive.google.com/file/d/1pmlBAfVb6K8BaD45F8OHpFKjGuoRhqzq/view?usp=drive_link)
+
+***
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems]
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|---------|-------------------------------------------------|-------------------------------------------------------------------------------|
