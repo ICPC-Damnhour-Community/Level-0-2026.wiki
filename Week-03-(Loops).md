@@ -69,8 +69,15 @@ Welcome to Week 3! 🎉 This week, we’ll dive into loops in C++, a core progra
 ***
 
 ## 🏆 Weekly Contest
-- **Contest Link:** [Access Codeforces Problems]
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/jSfmHPJ13v/contest/643968)
 ### 📝 Problems Overview
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
-|---------|-------------------------------------------------|-------------------------------------------------------------------------------|
+|------|-----|----|
+| **Free Palestine** | [Video](https://www.youtube.com/watch?v=4Jm7zQGWsqo&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Contest-Upsolving/Free%20Palestine.cpp)
+| **Draw a Square** | [Video](https://www.youtube.com/watch?v=4Jm7zQGWsqo&t=194s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Contest-Upsolving/Draw%20a%20Square.cpp)
+| **Enigma** | [Video](https://www.youtube.com/watch?v=4Jm7zQGWsqo&t=1143s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Contest-Upsolving/Enigma.cpp)
+| **Candies for Nephews** | [Video](https://www.youtube.com/watch?v=4Jm7zQGWsqo&t=1960s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Contest-Upsolving/Candies%20for%20Nephews.cpp)
+| **Multiply by 2, divide by 6** | [Video](https://www.youtube.com/watch?v=4Jm7zQGWsqo&t=2465s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Contest-Upsolving/Multiply%20by%202%2C%20divide%20by%206.cpp)
+| **Good Kid** | [Video](https://www.youtube.com/watch?v=4Jm7zQGWsqo&t=3446s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Contest-Upsolving/Good%20Kid.cpp)
+| **Beautiful Average** | [Video](https://www.youtube.com/watch?v=4Jm7zQGWsqo&t=4521s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-3/Contest-Upsolving/Beautiful%20Average.cpp)
