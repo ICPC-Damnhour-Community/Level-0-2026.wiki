@@ -24,15 +24,21 @@ Welcome to Week 4! 🎉 This week, we’ll explore arrays in C++, a fundamental 
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording|[Session](https://youtu.be/iAwsWMb0A0Q)
+|🎬 Recording|[session](https://youtu.be/iAwsWMb0A0Q)
 |📄 Slides| [slides](https://www.canva.com/design/DAG7TZUJNCg/kyMyzlyYKnEMHCiwUf_9uA/edit?utm_content=DAG7TZUJNCg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 |🔍 problems||
 |💻 Codes and Solutions||
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|------|-----|
+| **A -** [Police Recruits](https://codeforces.com/problemset/problem/427/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Mentoring/Police%20Recruits.cpp) |
+| **B -** [Arrays](https://codeforces.com/contest/572/problem/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Mentoring/Arrays.cpp) |
+| **C -** [Drinks](https://codeforces.com/problemset/problem/200/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Mentoring/Drinks.cpp) |
+| **D -** [Beautiful String](https://codeforces.com/contest/2162/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Mentoring/Beautiful%20String.cpp) |
+| **E -** [Matrix](https://codeforces.com/group/MWSDmqGsZm/contest/219774/problem/T) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Mentoring/Matrix.cpp) |
+| **F -** [Maximum Neighborhood](https://codeforces.com/contest/2170/problem/A) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Mentoring/Maximum%20Neighborhood.cpp) |
 
 ***
 
