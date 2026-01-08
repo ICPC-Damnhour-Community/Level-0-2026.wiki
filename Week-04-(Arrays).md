@@ -46,3 +46,19 @@ Welcome to Week 4! 🎉 This week, we’ll explore arrays in C++, a fundamental 
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
 
+***
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/jSfmHPJ13v/contest/659413)
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - Alicia** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Alicia.cpp)
+| **B - Lune** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Lune.cpp)
+| **C - Verso** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Verso.cpp)
+| **D - Monoco** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Monoco.cpp)
+| **E - Esquie** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Esquie.cpp)
+| **F - Renoir** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Renoir.cpp)
+| **G - Gustave** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Gustave.cpp)
+
