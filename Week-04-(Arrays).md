@@ -54,11 +54,11 @@ Welcome to Week 4! 🎉 This week, we’ll explore arrays in C++, a fundamental 
 
 | 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
 |------|-----|----|
-| **A - Alicia** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Alicia.cpp)
-| **B - Lune** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Lune.cpp)
-| **C - Verso** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Verso.cpp)
-| **D - Monoco** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Monoco.cpp)
-| **E - Esquie** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Esquie.cpp)
-| **F - Renoir** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Renoir.cpp)
-| **G - Gustave** | [Video]() |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Gustave.cpp)
+| **A - Alicia** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Alicia.cpp)
+| **B - Lune** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=457s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Lune.cpp)
+| **C - Verso** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=1000s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Verso.cpp)
+| **D - Monoco** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=1370s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Monoco.cpp)
+| **E - Esquie** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=2533s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Esquie.cpp)
+| **F - Renoir** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=2942s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Renoir.cpp)
+| **G - Gustave** | [Video](https://www.youtube.com/watch?v=X5bvgT_aPx0&t=4407s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-4/Contest-Upsolving/Gustave.cpp)
 
