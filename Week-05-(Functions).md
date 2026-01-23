@@ -4,7 +4,7 @@ Welcome to Week 5! 🎉 This week, we’ll explore functions in C++, essential t
 ## 📚 Resources
 | 📝 Topic | Type | 🔗 Link |
 |-----------|------|----------|
-| Functions (2024 Session) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=l-QFTryUYmw) until 02:06:23 |
+| Functions (2025 Session) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=0e7HMW0imCI) |
 | Functions 1 - Intro | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=z61hvizsrZs) |
 | Functions 2 - Practice | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=ksh0QLTaWt0) |
 | Functions 3 - Homework | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=Lu3z4rfU-2s) |
