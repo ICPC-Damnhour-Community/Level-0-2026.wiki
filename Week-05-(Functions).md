@@ -15,7 +15,8 @@ Welcome to Week 5! 🎉 This week, we’ll explore functions in C++, essential t
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
+|🎬 Recording|[Part1](https://drive.google.com/file/d/1LD-5-5BEcI5YuyHY1Ibxs5F5hwvBmzsh/view?usp=drive_link)|
+|🎬 Recording|[Part2 ](https://sider.ai/video-share/SQ45FtiI3b-V2642b-zam7)|
 |📄 Slides| |
 |🔍 problems||
 |💻 Codes and Solutions||
