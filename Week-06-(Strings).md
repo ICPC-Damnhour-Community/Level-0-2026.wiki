@@ -6,7 +6,7 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 ## 📚 Resources
 | 📝 Topic | Type | 🔗 Link |
 |-----------|------|----------|
-| Strings (2024 Session) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=l-QFTryUYmw&t=7583s) |
+| Strings (2025 Session) | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=Fq4JrJYAzs8) |
 | Char Arrays 1 - Intro | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=GoqfS1m1BYo) |
 | Char Arrays 2 - Practice | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=rxKcqvbWkL0) |
 | Char Arrays 3 - Homework | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=ZKE4VZHS9IY) |
