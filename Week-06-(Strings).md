@@ -12,6 +12,7 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 | Char Arrays 3 - Homework | 🎬 Video | [▶ Watch Here](https://www.youtube.com/watch?v=ZKE4VZHS9IY) |
 | Strings in C++ | 🎬 Video | [▶ Watch Here](https://youtu.be/RCz81Q8kDPU) |
 | Cpp Reference: Strings | 📄 Article | [Read Here](https://cplusplus.com/reference/string/string/) |
+| Methods & Built-in functions | 📄 Notes | [view](https://drive.google.com/file/d/1ztPYD-pvYD425ZciJ_TAHMT3gjyHwXGi/view?usp=sharing) |
 
 ***
 ## 🎥 Lecture Session
