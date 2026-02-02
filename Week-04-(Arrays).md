@@ -46,12 +46,10 @@ Welcome to Week 4! 🎉 This week, we’ll explore arrays in C++, a fundamental 
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
 | **Problem A** | [Video (00:00:00)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=0s) |[Code](https://drive.google.com/file/d/1XKOPhAvpC7N9lf5AIFL973ztHdMaKLsC/view?usp=drive_link)
-| **Problem B** | [Video (00:19:07)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=1147s) |[Code]
-(https://drive.google.com/file/d/1upmS5aV-laGQnP0qAcP2CnqxiXPK1Nho/view?usp=drive_link)
+| **Problem B** | [Video (00:19:07)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=1147s) |[Code](https://drive.google.com/file/d/1upmS5aV-laGQnP0qAcP2CnqxiXPK1Nho/view?usp=drive_link)
 | **Problem C** | [Video (00:39:18)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=2358s) |[Code](https://drive.google.com/file/d/1VOta8Iwh2CLExdTanmB8ltIkVQ_cW3KW/view?usp=drive_link)
 | **Problem D** | [Video (01:12:16)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=4336s) |[Code](https://drive.google.com/file/d/10ct2dPCVECahKEiQo4ACOAgBksUwOVZX/view?usp=drive_link)
-| **Problem E** | [Video (01:23:45)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=5025s) |[Code]
-(https://drive.google.com/file/d/1VqieHEiXGaeoK5lvzy2EeT0tVmgU0TB8/view?usp=drive_link)
+| **Problem E** | [Video (01:23:45)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=5025s) |[Code](https://drive.google.com/file/d/1VqieHEiXGaeoK5lvzy2EeT0tVmgU0TB8/view?usp=drive_link)
 | **Problem F** | [Video (01:36:23)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=5783s) |[Code](https://drive.google.com/file/d/1HEl7D2nQrg1IARcficEwDabSkttawKHt/view?usp=drive_link)
 | **Problem G** | [Video (01:51:00)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=6660s) |[Code](https://drive.google.com/file/d/1FDvLM9KBbqVtKYe9njqAFbNWjNh8yXVt/view?usp=drive_link)
 | **Problem H** | [Video (02:03:36)](https://www.youtube.com/watch?v=HfTPRbxHDa8&t=7416s) |[Code](https://drive.google.com/file/d/151Zb4HGwQOH5WpFR4dl_DSVEiM3CC5lg/view?usp=drive_link)
