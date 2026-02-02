@@ -23,10 +23,16 @@ Welcome to Week 5! 🎉 This week, we’ll explore functions in C++, essential t
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|------|-----|
+| **A -** [Five in One](https://codeforces.com/group/MWSDmqGsZm/contest/223205/problem/O) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Mentoring/Five%20in%20One.cpp) |
+| **B -** [The Smallest String Concatenation](https://codeforces.com/problemset/problem/632/C) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Mentoring/The%20Smallest%20String%20Concatenation.cpp) |
+| **C -** [Deck of Cards](https://codeforces.com/contest/2145/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Mentoring/Deck%20of%20Cards.cpp) |
+| **D -** [New Year Cake](https://codeforces.com/contest/2182/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Mentoring/New%20Year%20Cake.cpp) |
+
 
 ***
+
 
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
