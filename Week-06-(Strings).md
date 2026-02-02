@@ -19,7 +19,7 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 |📝 Topic|🔗 Link|
 |------|-----|
 |🎬 Recording||
-|📄 Slides| |
+|📄 Slides| [slides] (https://www.canva.com/design/DAHAD47XbDQ/OJGqs5MsX0NwTfDRMJ1r5Q/edit)
 |🔍 problems||
 |💻 Codes and Solutions||
 
