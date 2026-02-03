@@ -37,3 +37,20 @@ Welcome to Week 5! 🎉 This week, we’ll explore functions in C++, essential t
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A** | [Video (00:00:00)](https://www.youtube.com/watch?v=aLQM03fPQXA&t=0s) |[Code](https://drive.google.com/file/d/1gnU6NLdMnF-fRW15D6JxRC2ro-0GeI8s/view?usp=drive_link)
+| **Problem B** | [Video (00:11:24)](https://www.youtube.com/watch?v=aLQM03fPQXA&t=684s) |[Code](https://drive.google.com/file/d/1Ikt9SK3YNMxeNoJIwGlZVpRMnR867WwM/view?usp=drive_link)
+| **Problem C** | [Video (00:16:48)](https://www.youtube.com/watch?v=aLQM03fPQXA&t=1008s) |[Code](https://drive.google.com/file/d/19-B4wjOAecX0iMU0Csl8p0ZG8dX7jIaF/view?usp=drive_link)
+| **Problem D** | [Video (00:34:54)](https://www.youtube.com/watch?v=aLQM03fPQXA&t=2094s) |[Code](https://drive.google.com/file/d/1vz_NjYxesNQTuTlPtRhJ8mCPxOVAJmUW/view?usp=drive_link)
+| **Problem E** | [Video (00:47:12)](https://www.youtube.com/watch?v=aLQM03fPQXA&t=2832s) |[Code](https://drive.google.com/file/d/1RUOScIVIQe8JFc7WDVa0svC4pSbI4GZi/view?usp=drive_link)
+| **Problem F** | [Video (00:58:20)](https://www.youtube.com/watch?v=aLQM03fPQXA&t=3500s) |[Code](https://drive.google.com/file/d/1sVH1ElxckzmIWNKAgbgtBxtBYvOrvjk7/view?usp=drive_link)
+| **Problem G** | [Video (00:00:00)](https://www.youtube.com/watch?v=WbZMxQ2F5KE&t=0s) |[Code](https://drive.google.com/file/d/1Sd6uMb6vgWq5iGFVPgZAeBiGXZGlu_VC/view?usp=drive_link)
+| **Problem H** | [Video (00:10:04)](https://www.youtube.com/watch?v=WbZMxQ2F5KE&t=604s) |[Code](https://drive.google.com/file/d/1z2y84IXSVOOkK7fskHFWGi1fBX3EnkhB/view?usp=drive_link)
+| **Problem I** | [Video (00:32:05)](https://www.youtube.com/watch?v=WbZMxQ2F5KE&t=1925s) |[Code](https://drive.google.com/file/d/1YGBBMDRmr-9KZW5mgQE8vwWkTxAiXWGH/view?usp=drive_link)
+| **Problem J** | [Video (00:00:16)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=16s) |[Code](https://drive.google.com/file/d/1H_JBZtLsnuepa9SE098X1kPe9X3RQI-V/view?usp=drive_link)
+| **Problem K** | [Video (00:10:21)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=621s) |[Code](https://drive.google.com/file/d/1sQW4JJeJsToo3OeztewkRyd7eard9pY6/view?usp=drive_link)
+| **Problem L** | [Video (00:19:40)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=1180s) |[Code](https://drive.google.com/file/d/15m-jImfrvRWcCUi0sd0oGpzj1arZVIAz/view?usp=drive_link)
+| **Problem M** | [Video (00:23:15)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=1395s) |[Code](https://drive.google.com/file/d/1-NYc70gM-9YNBxcvO5fchreiw4Zcq5vV/view?usp=drive_link)
+| **Problem N** | [Video (00:33:49)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=2029s) |[Code](https://drive.google.com/file/d/1jCCPOidaZXgb7ia9er0quaBZr5Ch-CLg/view?usp=drive_link)
+| **Problem O** | [Video (00:38:19)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=2299s) |[Code](https://drive.google.com/file/d/1ZrNxYLqpvcJ2ma4-opbiCg1cT6Wu3c6O/view?usp=drive_link)
+| **Problem P** | [Video (00:38:33)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=2313s) |[Code](https://drive.google.com/file/d/103tI_JV1Aa7TKFuP0UfwUbqw4kShiXX-/view?usp=drive_link)
+| **Problem Q** | [Video (00:47:07)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=2827s) |[Code](https://drive.google.com/file/d/1PvRfzBkVezq2j1QmuxOj41OqxVMiYq8H/view?usp=drive_link)
