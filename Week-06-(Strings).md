@@ -28,6 +28,10 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 ## 📄 Mentoring Session
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |----|-----|-----|
+| **A -** [Good Number](https://codeforces.com/contest/365/problem/A)| [Video](https://www.youtube.com/watch?v=FI49fEGGxt4&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Mentoring/Good%20Number.cpp)
+| **B -** [Two Substrings](https://codeforces.com/problemset/problem/550/A)| [Video](https://www.youtube.com/watch?v=FI49fEGGxt4&t=3480s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Mentoring/Two%20Substrings.cpp)
+| **C -** [Palindrome with leading zeros](https://atcoder.jp/contests/abc198/tasks/abc198_b)| [Video](https://www.youtube.com/watch?v=FI49fEGGxt4&t=5040s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Mentoring/Palindrome%20with%20leading%20zeros.cpp)
+| **D -** [John Wick](https://codeforces.com/gym/105950/problem/J)| [Video](https://www.youtube.com/watch?v=FI49fEGGxt4&t=6135s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Mentoring/John%20Wick.cpp)
 
 ***
 
