@@ -54,3 +54,20 @@ Welcome to Week 5! 🎉 This week, we’ll explore functions in C++, essential t
 | **Problem O** | [Video (00:38:19)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=2299s) |[Code](https://drive.google.com/file/d/1ZrNxYLqpvcJ2ma4-opbiCg1cT6Wu3c6O/view?usp=drive_link)
 | **Problem P** | [Video (00:38:33)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=2313s) |[Code](https://drive.google.com/file/d/103tI_JV1Aa7TKFuP0UfwUbqw4kShiXX-/view?usp=drive_link)
 | **Problem Q** | [Video (00:47:07)](https://www.youtube.com/watch?v=n0AfNCCWNj0&t=2827s) |[Code](https://drive.google.com/file/d/1PvRfzBkVezq2j1QmuxOj41OqxVMiYq8H/view?usp=drive_link)
+
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/jSfmHPJ13v/contest/668568)
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - Triple Nuggets** | [Video](https://www.youtube.com/watch?v=5Zld6kk0KeQ&t=4830s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Contest-Upsolving/Triple%20Nuggets.cpp)
+| **B - Wizzo burgers** | [Video](https://www.youtube.com/watch?v=5Zld6kk0KeQ&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Contest-Upsolving/Wizzo%20burgers.cpp)
+| **C - Keep your head in the game** | [Video](https://www.youtube.com/watch?v=5Zld6kk0KeQ&t=917s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Contest-Upsolving/Keep%20your%20head%20in%20the%20game.cpp)
+| **D - Constructive** | [Video](https://www.youtube.com/watch?v=5Zld6kk0KeQ&t=3210s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Contest-Upsolving/Constructive.cpp)
+| **E - Shy?** | [Video](https://www.youtube.com/watch?v=Qh79LZwsX_o&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Contest-Upsolving/Shy.cpp)
+| **F - What the actual HACK is going on here?** | [Video](https://www.youtube.com/watch?v=Qh79LZwsX_o&t=1177s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Contest-Upsolving/What%20the%20actual%20HACK%20is%20going%20on%20here.cpp)
+| **G - I love when I make it easy for you** | [Video](https://www.youtube.com/watch?v=Qh79LZwsX_o&t=1857s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-5/Contest-Upsolving/I%20love%20when%20I%20make%20it%20easy%20for%20you.cpp)
+
+
