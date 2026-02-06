@@ -18,7 +18,8 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
+|🎬 Recording|[Part1](https://www.youtube.com/watch?v=wLMlebh0n_g)|
+|🎬 Recording|[Part2](https://www.youtube.com/watch?v=9T_Chi11cHc)|
 |📄 Slides| [slides](https://www.canva.com/design/DAHAD47XbDQ/OJGqs5MsX0NwTfDRMJ1r5Q/edit) |
 |🔍 problems||
 |💻 Codes and Solutions||
