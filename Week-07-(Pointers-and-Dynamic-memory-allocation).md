@@ -11,8 +11,9 @@ Welcome to Week 7! 🎉 This week, we will focus on Pointers and memory allocati
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
-|🎬 Recording||
-|📄 Slides| |
+|🎬 Recording|[Part 1](https://sider.ai/video-share/GjtycZuBty0tmwwN9gFfyY)|
+|🎬 Recording|[Part 2](https://sider.ai/video-share/Wx_svbsTPj4exWKyTN1RXd)|
+|📄 Slides| [Slides](https://www.canva.com/design/DAHAuTHbIEs/qPvjPDc85k5ZBDZynVEZFQ/view?utm_content=DAHAuTHbIEs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h01f256daf7)|
 |🔍 problems||
 |💻 Codes and Solutions||
 
