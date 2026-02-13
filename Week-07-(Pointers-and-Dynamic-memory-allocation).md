@@ -19,8 +19,13 @@ Welcome to Week 7! 🎉 This week, we will focus on Pointers and memory allocati
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|------|-----|
+| **A -** [Following the String](https://codeforces.com/contest/1927/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Mentoring/Following%20the%20String.cpp) |
+| **B -** [Offshores](https://codeforces.com/contest/2194/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Mentoring/Offshores.cpp) |
+| **C -** [Triple Attack](https://atcoder.jp/contests/abc368/tasks/abc368_c) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Mentoring/Triple%20Attack.cpp) |
+| **D -** [Meme Problem](https://codeforces.com/problemset/problem/1076/C) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Mentoring/Meme%20Problem.cpp) |
+| **E -** [Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Mentoring/Maximum%20Subarray%20Sum.cpp) |
 
 ***
 
