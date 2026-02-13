@@ -33,7 +33,7 @@ Here’s a preview of the topics you’ll be learning each week. Each week inclu
 |[Week 6](./Week-06-(Strings)) | Char Arrays, and Strings Functions.|
 |[Week 7](./Week-07-(Pointers-and-Dynamic-memory-allocation)) | Pointers and Dynamic memory allocation|
 |[Week 8](./Week-08-(Time-Complexity)) | Complexity Analysis.|
-|[Week 9](./Week-09-(Revision-and-Level1-Qualification-Contest)) | Revision and Level1 Qualification Contest|
+|[Week 10](./Week-10-(Revision-and-Level1-Qualification-Contest)) | Revision and Level1 Qualification Contest|
 
 ***
 
