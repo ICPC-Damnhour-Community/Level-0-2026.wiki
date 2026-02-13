@@ -64,3 +64,20 @@ Welcome to Week 6! 🎉 This week, we will focus on strings in C++, essential to
 | **Problem X** | [Video (01:01:25)](https://www.youtube.com/watch?v=NPKh88RY6oo&t=3685s) |[Code](https://drive.google.com/file/d/1zCtbC_8ug2siXdh__e9flvKo99E894Pq/view?usp=drive_link)
 | **Problem Y** | [Video (01:06:31)](https://www.youtube.com/watch?v=NPKh88RY6oo&t=3991s) |[Code](https://drive.google.com/file/d/1P55k_uMbso45iTmIiVypi22iSYYaLKnU/view?usp=drive_link)
 | **Problem Z** | [Video (01:13:18)](https://www.youtube.com/watch?v=NPKh88RY6oo&t=4398s) |[Code](https://drive.google.com/file/d/1AGe29wnXXmKhUiZc5tA4a7QkAmLuSfwP/view?usp=drive_link)
+
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/jSfmHPJ13v/contest/670297)
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - Your (so funny) friend** | [Video](https://www.youtube.com/watch?v=RkVV08wT3B0&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Contest-Upsolving/Your%20(so%20funny)%20friend.cpp)
+| **B - Ayo?** | [Video](https://www.youtube.com/watch?v=RkVV08wT3B0&t=1290s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Contest-Upsolving/Ayo.cpp)
+| **C - oring one** | [Video](https://www.youtube.com/watch?v=RkVV08wT3B0&t=1560s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Contest-Upsolving/oring%20one.cpp)
+| **D - River forever** | [Video](https://www.youtube.com/watch?v=RkVV08wT3B0&t=2700s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Contest-Upsolving/River%20forever.cpp)
+| **E - Combination FUSH** | [Video](https://www.youtube.com/watch?v=RkVV08wT3B0&t=4490s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Contest-Upsolving/Combination%20FUSH.cpp)
+| **F - Huh....** | [Video](https://www.youtube.com/watch?v=RkVV08wT3B0&t=5400s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Contest-Upsolving/Huh.....cpp)
+| **G - Gramajargen arise** | [Video](https://www.youtube.com/watch?v=RkVV08wT3B0&t=6600s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-6/Contest-Upsolving/Gramajargen%20arise.cpp)
+
+
