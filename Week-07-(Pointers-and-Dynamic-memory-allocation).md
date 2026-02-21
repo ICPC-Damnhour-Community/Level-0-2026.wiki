@@ -32,3 +32,20 @@ Welcome to Week 7! 🎉 This week, we will focus on Pointers and memory allocati
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+
+***
+
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/jSfmHPJ13v/contest/672148)
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - Perfect Root** | [Video](https://www.youtube.com/watch?v=6NZHL32ryTM&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Contest-Upsolving/Perfect%20Root.cpp)
+| **B - Game 23** | [Video](https://www.youtube.com/watch?v=6NZHL32ryTM&t=453s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Contest-Upsolving/Game%2023.cpp)
+| **C - Two Friends** | [Video](https://www.youtube.com/watch?v=6NZHL32ryTM&t=1154s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Contest-Upsolving/Two%20Friends.cpp)
+| **D - Going to the Cinema** | [Video](https://www.youtube.com/watch?v=6NZHL32ryTM&t=1842s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Contest-Upsolving/Going%20to%20the%20Cinema.cpp)
+| **E - Bowling Frame** | [Video](https://www.youtube.com/watch?v=6NZHL32ryTM&t=2716s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Contest-Upsolving/Bowling%20Frame.cpp)
+| **F - Sequence Game** | [Video](https://www.youtube.com/watch?v=6NZHL32ryTM&t=3666s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Contest-Upsolving/Sequence%20Game.cpp)
+| **G - Partition** | [Video](https://www.youtube.com/watch?v=6NZHL32ryTM&t=4140s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Contest-Upsolving/Partition.cpp)
