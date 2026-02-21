@@ -24,6 +24,9 @@ By the end of this week, you will be able to evaluate the performance of algorit
 ## 📄 Mentoring Session
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |----|-----|-----|
+| **A -** [Tricky Sum](https://codeforces.com/contest/598/problem/A)| [Video](https://www.youtube.com/watch?v=tuaJ8jZuycs&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Mentoring/Tricky%20Sum.cpp)
+| **B -** [Chaya Calendar](https://codeforces.com/contest/1932/problem/B)| [Video](https://www.youtube.com/watch?v=tuaJ8jZuycs&t=2400s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Mentoring/Chaya%20Calendar.cpp)
+| **C -** [Subarray Sums I](https://cses.fi/problemset/task/1660)| [Video](https://www.youtube.com/watch?v=tuaJ8jZuycs&t=4875s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Mentoring/Subarray%20Sums%20I.cpp)
 
 ***
 
