@@ -46,7 +46,7 @@ By the end of this week, you will be able to evaluate the performance of algorit
 | **C - Game** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=876s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Game.cpp)
 | **D - Panoramix's Prediction** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=1847s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Panoramix's%20Prediction.cpp)
 | **E - String Rotation Game** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=2595s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/String%20Rotation%20Game.cpp)
-| **F - Prefiquence** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=3342s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/main/Week-8/Contest-Upsolving/Prefiquence.cpp)
+| **F - Prefiquence** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=3342s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Prefiquence.cpp)
 | **G - Maximum Subarray Alternating Sum** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=3963s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Maximum%20Subarray%20Alternating%20Sum.cpp)
 | **H - Divide it!** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=4881s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Divide%20it!.cpp)
 | **X - Binary Cut** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=5243s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Binary%20Cut.cpp)
