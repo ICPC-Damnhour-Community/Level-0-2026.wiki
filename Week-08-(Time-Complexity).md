@@ -33,3 +33,21 @@ By the end of this week, you will be able to evaluate the performance of algorit
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+
+***
+
+## 🏆 Weekly Contest
+- **Contest Link:** [Access Codeforces Problems](https://codeforces.com/group/jSfmHPJ13v/contest/673936)
+### 📝 Problems Overview
+
+| 🔍 Problem |  🎥 Video Tutorial    | 🔗 Code Solution                                                                 |
+|------|-----|----|
+| **A - Studying Algorithms** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Studying%20Algorithms.cpp)
+| **B - Kyoya and Photobooks** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=395s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Kyoya%20and%20Photobooks.cpp)
+| **C - Game** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=876s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Game.cpp)
+| **D - Panoramix's Prediction** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=1847s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Panoramix's%20Prediction.cpp)
+| **E - String Rotation Game** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=2595s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/String%20Rotation%20Game.cpp)
+| **F - Prefiquence** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=3342s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/main/Week-8/Contest-Upsolving/Prefiquence.cpp)
+| **G - Maximum Subarray Alternating Sum** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=3963s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Maximum%20Subarray%20Alternating%20Sum.cpp)
+| **H - Divide it!** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=4881s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Divide%20it!.cpp)
+| **X - Binary Cut** | [Video](https://www.youtube.com/watch?v=WO-5dHt_qZY&t=5243s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Contest-Upsolving/Binary%20Cut.cpp)
