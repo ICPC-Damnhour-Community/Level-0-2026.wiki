@@ -15,10 +15,11 @@ By the end of this week, you will be able to solve big and hard problems, implem
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
+|💻 Codes and Solutions|[Codes](https://ideone.com/lwXuN8)|
 |🎬 Recording||
 |📄 Slides| |
 |🔍 problems||
-|💻 Codes and Solutions||
+
 
 ***
 ## 📄 Mentoring Session
@@ -30,3 +31,7 @@ By the end of this week, you will be able to solve big and hard problems, implem
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A** | [Video](https://www.youtube.com/watch?v=at4FOqbDdY8&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Upsolving/A.cpp)
+| **Problem B** | [Video](https://www.youtube.com/watch?v=at4FOqbDdY8&t=290s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Upsolving/B.cpp)
+| **Problem C** | [Video](https://www.youtube.com/watch?v=at4FOqbDdY8&t=921s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Upsolving/C.cpp)
+| **Problem D** | [Video](https://www.youtube.com/watch?v=at4FOqbDdY8&t=1147s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Upsolving/D.cpp)
