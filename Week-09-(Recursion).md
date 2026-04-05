@@ -23,11 +23,11 @@ By the end of this week, you will be able to solve big and hard problems, implem
 
 ***
 ## 📄 Mentoring Session
-|🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
-|----|-----|-----|
+|🔍 Problem Name|💻 Code Solution|
+|----|-----|
 | **A -** [3n + 1 sequence](https://codeforces.com/group/MWSDmqGsZm/contest/223339/problem/Q) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Mentoring/3n%20%2B%201%20sequence.cpp) |
-| **B -** [Pipes](https://codeforces.com/problemset/problem/1234/C) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Mentoring/Pipes%20sol_1.cpp) |
-| **B -** [Pipes](https://codeforces.com/problemset/problem/1234/C) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Mentoring/Pipes%20sol_2.cpp) |
+| **B -** [Pipes](https://codeforces.com/problemset/problem/1234/C) | [Code_1](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Mentoring/Pipes%20sol_1.cpp) |
+| **B -** [Pipes](https://codeforces.com/problemset/problem/1234/C) | [Code_2](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Mentoring/Pipes%20sol_2.cpp) |
 | **C -** [Equivalent Strings](https://codeforces.com/contest/559/problem/B) | [Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-9/Mentoring/Equivalent%20Strings.cpp) |
 ***
 
