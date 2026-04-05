@@ -43,6 +43,17 @@ Welcome to Week 7! 🎉 This week, we will focus on Pointers and memory allocati
 | **Problem I** | [Video](https://www.youtube.com/watch?v=iBadX3oLhQw&t=2115s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/I.cpp)
 | **Problem J** | [Video](https://www.youtube.com/watch?v=iBadX3oLhQw&t=2755s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/J.cpp)
 | **Problem K** | [Video](https://www.youtube.com/watch?v=iBadX3oLhQw&t=3626s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/K.cpp)
+| **Problem L** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=16s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/L.cpp)
+| **Problem M** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=620s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/M.cpp)
+| **Problem N** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=865s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/N.cpp)
+| **Problem O** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=1190s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/O.cpp)
+| **Problem P** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=1486s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/P.cpp)
+| **Problem Q** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=1500s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/Q.cpp)
+| **Problem R** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=2157s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/R.cpp)
+| **Problem S** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=2359s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/S.cpp)
+| **Problem T** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=2730s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/T.cpp)
+| **Problem U** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=3504s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/U.cpp)
+| **Problem V** | [Video](https://www.youtube.com/watch?v=C1b1ix8qekE&t=3721s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/V.cpp)
 ***
 
 
