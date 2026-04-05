@@ -15,10 +15,10 @@ By the end of this week, you will be able to evaluate the performance of algorit
 ## 🎥 Lecture Session
 |📝 Topic|🔗 Link|
 |------|-----|
+|💻 Codes and Solutions|[Codes](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/lec.cpp.txt)|
 |🎬 Recording||
 |📄 Slides| |
 |🔍 problems||
-|💻 Codes and Solutions||
 
 ***
 ## 📄 Mentoring Session
