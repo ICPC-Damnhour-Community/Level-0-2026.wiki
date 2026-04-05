@@ -32,7 +32,17 @@ Welcome to Week 7! 🎉 This week, we will focus on Pointers and memory allocati
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
-
+| **Problem A** | [Video (00:00:00)](https://www.youtube.com/watch?v=nTsn7-VT7AQ&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/A.cpp)
+| **Problem B** | [Video (00:07:36)](https://www.youtube.com/watch?v=nTsn7-VT7AQ&t=531s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/B.cpp)
+| **Problem C** | [Video (00:10:28)](https://www.youtube.com/watch?v=nTsn7-VT7AQ&t=942s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/C.cpp)
+| **Problem D** | [Video (00:12:13)](https://www.youtube.com/watch?v=nTsn7-VT7AQ&t=1503s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/D.cpp)
+| **Problem E** | [Video (00:25:01)](https://www.youtube.com/watch?v=nTsn7-VT7AQ&t=2357s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/E.cpp)
+| **Problem F** | [Video (00:40:03)](https://www.youtube.com/watch?v=iBadX3oLhQw&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/F.cpp)
+| **Problem G** | [Video (00:57:37)](https://www.youtube.com/watch?v=iBadX3oLhQw&t=566s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/G.cpp)
+| **Problem H** | [Video (00:00:00)](https://www.youtube.com/watch?v=iBadX3oLhQw&t=1119s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/H.cpp)
+| **Problem I** | [Video (00:22:16)](https://www.youtube.com/watch?v=iBadX3oLhQw&t=2115s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/I.cpp)
+| **Problem J** | [Video (00:32:26)](https://www.youtube.com/watch?v=iBadX3oLhQw&t=2755s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/J.cpp)
+| **Problem K** | [Video (00:42:24)](https://www.youtube.com/watch?v=iBadX3oLhQw&t=3626s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-7/Upsolving/K.cpp)
 ***
 
 
