@@ -33,6 +33,18 @@ By the end of this week, you will be able to evaluate the performance of algorit
 ## 📄 Practice Sheet
 |🔍 Problem Name|🎥 Video Solution|💻 Code Solution|
 |------|-----|----|
+| **Problem A** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=0s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/A.cpp)
+| **Problem B** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=459s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/B.cpp)
+| **Problem C** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=1319s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/C.cpp)
+| **Problem D** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=1542s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/D.cpp)
+| **Problem E** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=3505s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/E.cpp)
+| **Problem F** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=3952s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/F.cpp)
+| **Problem G** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=4433s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/G.cpp)
+| **Problem H** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=5989s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/H.cpp)
+| **Problem I** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=6112s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/I.cpp)
+| **Problem J** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=6771s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/J.cpp)
+| **Problem K** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=7532s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/K.cpp)
+| **Problem L** | [Video](https://www.youtube.com/watch?v=duud1LsydVE&t=8246s) |[Code](https://github.com/ICPC-Damnhour-Community/Level-0-2026/blob/main/Week-8/Upsolving/L.cpp)
 ***
 
 ## 🏆 Weekly Contest
